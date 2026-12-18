@@ -1,0 +1,5 @@
+# name  type(E/M/L)  route (track section numbers, in the order the train passes them)
+Green-Line  E  1 2 3
+Karakoram   E  3 2 1
+Local-1     L  2 3
+Mail-7      M  4 3
